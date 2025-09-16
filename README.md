@@ -1,4 +1,4 @@
-# EasyMailer API
+# Mailer API
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -20,13 +20,13 @@ A simple and efficient Flask-based API for sending emails using the Gmail API. D
 
 ## Setup Instructions
 
-Follow these steps to get the EasyMailer API up and running on your local machine.
+Follow these steps to get the Mailer API up and running on your local machine.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/abdulrahmon2384/easymailer.git
-cd easymailer
+git clone https://github.com/abdulrahmon2384/mailer.git
+cd mailer
 ```
 
 ### 2. Create and Activate a Virtual Environment
